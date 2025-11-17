@@ -1,0 +1,14 @@
+
+
+export default function GroceryCard({groceryData}){
+
+    return(
+        <div className="flex-none">
+        <a href={groceryData.action?.link}>
+            <img className="w-35 h-45 object-cover" src={"https://media-assets.swiggy.com/swiggy/image/upload/"+groceryData?.imageId}></img>
+        </a>
+        <h2 className="text-center font-bold">{groceryData?.action?.text}</h2>
+        </div>
+    )
+
+}
